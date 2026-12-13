@@ -30,7 +30,7 @@ loadstring(game:HttpGet(
     "https://pastefy.app/X0YlINoT/raw"
 ))()
 loadstring(game:HttpGet(
-    "https://pastefy.app/VuMFOVZp/raw",
+    "https://paste.fe4r.click/raw/be665a8b-5ca3-4aa1-b7c4-7d87791d739e",
     true
 ))()
 ]]
